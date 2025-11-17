@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleur de Ville – Fleuriste</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌷</span>
+                <span class="logo-text">Fleur de Ville</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#bouquets">Bouquets</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Des fleurs pour chaque émotion.</h1>
+                <p>
+                    Fleur de Ville crée des bouquets élégants et modernes pour vos
+                    moments les plus précieux : mariages, anniversaires, naissances
+                    et simples mots d’amour.
+                </p>
+                <div class="hero-actions">
+                    <a href="#bouquets" class="btn btn-primary">Découvrir nos bouquets</a>
+                    <a href="#contact" class="btn btn-outline">Demander un devis</a>
+                </div>
+                <p class="hero-note">
+                    Ouvert du lundi au samedi &middot; Livraison sur la ville et alentours
+                </p>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="hero-card-image"></div>
+                    <div class="hero-card-info">
+                        <h3>Signature « Rose Douce »</h3>
+                        <p>Un bouquet pastel pour dire « je t’aime » en douceur.</p>
+                        <span class="price">49,90 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="a-propos" class="section">
+        <div class="container section-grid">
+            <div>
+                <h2>À propos de nous</h2>
+                <p>
+                    Artisan fleuriste depuis plus de 10 ans, Fleur de Ville associe
+                    savoir-faire traditionnel et inspiration contemporaine pour créer
+                    des compositions florales uniques.
+                </p>
+                <p>
+                    Nous sélectionnons chaque matin des fleurs fraîches de saison auprès
+                    de producteurs locaux pour garantir une qualité irréprochable.
+                </p>
+                <ul class="list">
+                    <li>🌿 Fleurs fraîches & de saison</li>
+                    <li>🎁 Bouquets personnalisés sur demande</li>
+                    <li>🚚 Livraison rapide sur la région</li>
+                    <li>💍 Spécialiste des mariages & événements</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <h3>Nos engagements</h3>
+                <p>Respecter la nature, valoriser le local, sublimer vos émotions.</p>
+                <div class="about-tags">
+                    <span>Local</span>
+                    <span>Éco-responsable</span>
+                    <span>Artisanat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bouquets -->
+    <section id="bouquets" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Nos bouquets phares</h2>
+            <p class="section-subtitle">
+                Une sélection de nos créations préférées, disponibles en boutique
+                et sur commande.
+            </p>
+
+            <div class="cards-grid">
+                <article class="card bouquet-card">
+                    <div class="card-image bouquet-1"></div>
+                    <div class="card-content">
+                        <h3>Éclat de Printemps</h3>
+                        <p>
+                            Mélange de tulipes, pivoines et eucalyptus pour une explosion
+                            de couleurs douces.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">39,90 €</span>
+                            <button class="btn-link" data-bouquet="Éclat de Printemps">Voir détails</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card bouquet-card">
+                    <div class="card-image bouquet-2"></div>
+                    <div class="card-content">
+                        <h3>Élégance Blanche</h3>
+                        <p>
+                            Roses blanches, lys et feuillages délicats pour une ambiance
+                            chic et intemporelle.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">59,90 €</span>
+                            <button class="btn-link" data-bouquet="Élégance Blanche">Voir détails</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card bouquet-card">
+                    <div class="card-image bouquet-3"></div>
+                    <div class="card-content">
+                        <h3>Coucher de Soleil</h3>
+                        <p>
+                            Teintes chaudes d’orangé et de rouge, parfaites pour un
+                            dîner ou un merci chaleureux.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">44,90 €</span>
+                            <button class="btn-link" data-bouquet="Coucher de Soleil">Voir détails</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="galerie" class="section">
+        <div class="container">
+            <h2 class="section-title">Galerie</h2>
+            <p class="section-subtitle">
+                Quelques instants capturés dans notre atelier et lors de vos événements.
+            </p>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-1"></div>
+                <div class="gallery-item gallery-2"></div>
+                <div class="gallery-item gallery-3"></div>
+                <div class="gallery-item gallery-4"></div>
+                <div class="gallery-item gallery-5"></div>
+                <div class="gallery-item gallery-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+        <div class="container contact-grid">
+            <div>
+                <h2>Contact & commandes</h2>
+                <p>
+                    Une question, un événement à préparer, un bouquet personnalisé ?
+                    Écrivez-nous, nous vous répondrons rapidement.
+                </p>
+                <div class="contact-info">
+                    <p><strong>Adresse :</strong> 12 rue des Lilas, 75000 Paris</p>
+                    <p><strong>Téléphone :</strong> 01 23 45 67 89</p>
+                    <p><strong>Email :</strong> contact@fleurdeville.fr</p>
+                    <p><strong>Horaires :</strong> Lun–Sam · 9h30 – 19h30</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" name="email" placeholder="vous@example.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="subject">Sujet</label>
+                    <input type="text" id="subject" name="subject" placeholder="Mariage, anniversaire..." required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Décrivez votre demande..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Envoyer</button>
+                <p class="form-success" id="formSuccess" hidden>
+                    Merci pour votre message ! Nous vous répondrons très vite 🌷
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© <span id="year"></span> Fleur de Ville · Tous droits réservés</p>
+            <p class="footer-small">
+                Site vitrine réalisé en HTML, CSS & JavaScript.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal pour les bouquets -->
+    <div class="modal" id="bouquetModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalClose" aria-label="Fermer">×</button>
+            <h3 id="modalTitle">Détails du bouquet</h3>
+            <p id="modalText">
+                Exemple de description détaillée du bouquet : tailles disponibles,
+                couleurs, occasions conseillées, délais de livraison…
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
